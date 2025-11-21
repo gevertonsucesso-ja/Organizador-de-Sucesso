@@ -1,0 +1,16 @@
+{
+  "name": "Organizador Semanal de Sucesso",
+  "short_name": "Organizador",
+  "description": "Seu organizador semanal para o sucesso acadêmico.",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f3f4f6",
+  "theme_color": "#6366f1",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
